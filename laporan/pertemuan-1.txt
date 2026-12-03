@@ -1,0 +1,3 @@
+Pertemuan 1
+Mempelajari dasar-dasar Git dan GitHub.
+Membuat repository lokal dan memahami perintah git innit, git add, commit, dangil log.

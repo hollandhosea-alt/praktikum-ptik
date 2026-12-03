@@ -3,9 +3,11 @@
 Nama: \[HOLLAND HOSEA RAJA SIHOMBING]
 NIM: \[2605112102]
 
+KELAS: \[CE-1F]
+
 ## Deskripsi
 
-Repository latihan Git dan GitHub untuk mata kuliah PTIK.
+Repository latihan Git dan GitHub untuk mata kuliah Praktikum Teknologi Informasi Komputer (PTIK).
 
 
 
@@ -17,7 +19,7 @@ Repository latihan Git dan GitHub untuk mata kuliah PTIK.
 
 
 
-\## Fitur baru 
+\## Fitur baru
 
 Mencoba penggunaan branch pada Git.
 

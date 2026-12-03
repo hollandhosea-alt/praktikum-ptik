@@ -1,0 +1,3 @@
+Pertemuan 2
+Mempelajari cara melacak perubahan menggunakn Git.
+Memahami penggunaan branch, switch, merge, dan puske GitHub.
